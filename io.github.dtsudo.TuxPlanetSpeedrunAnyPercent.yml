@@ -47,4 +47,4 @@ modules:
       - type: script
         dest-filename: run.sh
         commands:
-          - zypak-wrapper.sh /app/main/tux-planet-speedrun-any-percent --ozone-platform-hint=auto "$@"
+          - zypak-wrapper.sh /app/main/tux-planet-speedrun-any-percent --enable-features=UseOzonePlatform,WaylandWindowDecorations --ozone-platform-hint=auto "$@"
